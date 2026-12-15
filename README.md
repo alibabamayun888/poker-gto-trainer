@@ -2,6 +2,13 @@
 
 **基于 CFR 算法与深度神经网络的德州扑克 GTO 策略训练和决策分析工具** — 支持 1v1 至 1v9 对战、自我博弈训练、策略评估、API 接入与可视化分析。
 
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++17">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch 2.0+">
+  <img src="https://img.shields.io/badge/GTO-Strategy-orange?style=for-the-badge" alt="GTO Strategy">
+  <img src="https://img.shields.io/badge/CFR-Algorithm-blueviolet?style=for-the-badge" alt="CFR Algorithm">
+</p>
 **Poker GTO Trainer | Texas Hold'em AI Strategy Tool | CFR + Deep Learning** — Supports 1v1 to 1v9 gameplay, self-play training, strategy evaluation, developer API and visualization.
 
 简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [项目主页](https://alibabamayun888.github.io/poker-gto-trainer/)
@@ -16,13 +23,6 @@
 
 
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++17">
-  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+">
-  <img src="https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch 2.0+">
-  <img src="https://img.shields.io/badge/GTO-Strategy-orange?style=for-the-badge" alt="GTO Strategy">
-  <img src="https://img.shields.io/badge/CFR-Algorithm-blueviolet?style=for-the-badge" alt="CFR Algorithm">
-</p>
 
 <p align="center">
   <strong>基于 CFR 算法与深度神经网络的德州扑克 GTO 策略训练和决策分析工具</strong><br>
