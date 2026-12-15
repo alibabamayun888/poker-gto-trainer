@@ -1,4 +1,6 @@
-# Poker GTO Trainer | Texas Hold'em GTO and CFR Strategy Tool
+# Poker GTO Trainer | Texas Hold'em Poker AI Strategy Source Code | CFR + Deep Learning
+
+**A Texas Hold'em GTO strategy training and decision analysis tool based on CFR (Counterfactual Regret Minimization) and deep neural networks** — supports 1v1 to 1v9 gameplay, self-play training, strategy evaluation, developer API and visualization.
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
@@ -14,7 +16,7 @@
   <strong>A Texas Hold'em GTO strategy trainer and decision-analysis tool based on CFR and deep neural networks</strong><br>
   Supports heads-up and 1vN play, self-play training, strategy evaluation, API integration, and visualization
 </p>
-
+**Poker GTO Trainer** is designed for developers, researchers and poker strategy learners. It combines CFR algorithm with deep learning for GTO (Game Theory Optimal) strategy learning, training and validation.
 ## Contents
 
 - [Overview](#overview)
