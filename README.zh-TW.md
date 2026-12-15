@@ -1,4 +1,9 @@
-# Poker GTO Trainer｜撲克 GTO 訓練器與德州撲克 AI 策略工具
+# Poker GTO Trainer｜撲克 GTO 訓練器與德州撲克 AI 策略源碼｜CFR + Deep Learning
+
+**基於 CFR 演算法與深度神經網路的德州撲克 GTO 策略訓練和決策分析工具** — 支援 1v1 至 1v9 對戰、自我博弈訓練、策略評估、API 接入與視覺化分析。
+
+**Poker GTO Trainer | Texas Hold'em AI Strategy Tool | CFR + Deep Learning** — Supports 1v1 to 1v9 gameplay, self-play training, strategy evaluation, developer API and visualization.
+
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
@@ -16,6 +21,15 @@
   支援 1v1 至 1v9 對戰、自我博弈訓練、策略評估、API 整合與視覺化分析
 </p>
 
+
+
+功能特性 · 技術架構 · 快速開始 · API 範例 · 效能數據 · [相關搜尋](#相關搜尋)
+
+---
+
+## 相關搜尋
+
+撲克 GTO 訓練器 · 德州撲克 AI 源碼 · CFR 演算法 · 博弈論最優策略 · 自我博弈訓練 · 撲克決策分析 · 強化學習撲克 · PyTorch 撲克 AI · C++ 博弈樹搜尋
 ## 目錄
 
 - [專案簡介](#專案簡介)
